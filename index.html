@@ -12015,25 +12015,26 @@ const FM_W = 1080, FM_H = 1920;
 const FB_YOL = 'foto/film/';
 /* durak adı → fotoğraf. fx/fy: kadrajın odak noktası (0..1), yon: Ken Burns kayma yönü */
 const FB_FOTO = {
-  'istanbul|Topkapı Sarayı':                 { f:'topkapi',     fx:.55, fy:.5, yon:1 },
-  'istanbul|Ayasofya':                       { f:'ayasofya',    fx:.5,  fy:.42, yon:-1 },
-  'istanbul|Yerebatan Sarnıcı':              { f:'yerebatan',   fx:.5,  fy:.5, yon:1 },
-  'istanbul|Sultanahmet Camii (Mavi Cami)':  { f:'sultanahmet', fx:.5,  fy:.45, yon:-1 },
-  'istanbul|Süleymaniye Camii':              { f:'suleymaniye', fx:.5,  fy:.35, yon:1 },
-  'istanbul|Galata Kulesi':                  { f:'galata',      fx:.5,  fy:.4, yon:-1 },
-  'kapadokya|Göreme Açık Hava Müzesi':       { f:'goreme',      fx:.5,  fy:.5, yon:1 },
-  'kapadokya|Uçhisar Kalesi':                { f:'uchisar',     fx:.5,  fy:.45, yon:-1 },
-  'roma|Kolezyum, Forum ve Palatino':        { f:'kolezyum',    fx:.5,  fy:.5, yon:1 },
-  'roma|Pantheon':                           { f:'pantheon',    fx:.55, fy:.5, yon:-1 },
-  'roma|Trevi Çeşmesi ve Spagna merdivenleri — gece': { f:'trevi', fx:.5, fy:.5, yon:1 },
-  'atina|Akropol ve Parthenon':              { f:'parthenon',   fx:.5,  fy:.5, yon:-1 }
+  'istanbul|Topkapı Sarayı':                 { f:'topkapi',     fx:.55, fy:.5, yon:1, yuzey:'mermer' },
+  'istanbul|Ayasofya':                       { f:'ayasofya',    fx:.5,  fy:.42, yon:-1, yuzey:'mermer', my:680 },
+  'istanbul|Yerebatan Sarnıcı':              { f:'yerebatan',   fx:.5,  fy:.5, yon:1, yuzey:'mermer' },
+  'istanbul|Sultanahmet Camii (Mavi Cami)':  { f:'sultanahmet', fx:.5,  fy:.45, yon:-1, yuzey:'mermer' },
+  'istanbul|Süleymaniye Camii':              { f:'suleymaniye', fx:.5,  fy:.35, yon:1, yuzey:'mermer' },
+  'istanbul|Galata Kulesi':                  { f:'galata',      fx:.5,  fy:.4, yon:-1, yuzey:'kirec' },
+  'kapadokya|Göreme Açık Hava Müzesi':       { f:'goreme',      fx:.5,  fy:.5, yon:1, yuzey:'tas' },
+  'kapadokya|Uçhisar Kalesi':                { f:'uchisar',     fx:.5,  fy:.45, yon:-1, yuzey:'tas' },
+  'roma|Kolezyum, Forum ve Palatino':        { f:'kolezyum',    fx:.5,  fy:.5, yon:1, yuzey:'kirec' },
+  'roma|Pantheon':                           { f:'pantheon',    fx:.55, fy:.5, yon:-1, yuzey:'mermer' },
+  'roma|Trevi Çeşmesi ve Spagna merdivenleri — gece': { f:'trevi', fx:.5, fy:.5, yon:1, yuzey:'kirec' },
+  'atina|Akropol ve Parthenon':              { f:'parthenon',   fx:.5,  fy:.5, yon:-1, yuzey:'mermer' }
 };
 const FB_KUNYE = {
   ayasofya:['Wiki leylek','CC BY 4.0'], topkapi:['Joseolgon','CC BY 4.0'], yerebatan:['Nan Palmero','CC BY 2.0'],
   sultanahmet:['Julian Lupyan','CC0'], suleymaniye:['Jakub Hałun','CC BY 4.0'], galata:['Jorge Láscar','CC BY 2.0'],
   goreme:['prilfish','CC BY 2.0'], uchisar:['AlphaBetaGamma','CC BY 4.0'], kolezyum:['Anil Öztas','CC BY 4.0'],
   pantheon:['Neil','CC BY 2.0'], trevi:['Wilfredor','CC0'], parthenon:['Jebulon','CC0'],
-  sap_ugur:['Alias 0591','CC BY 2.0'], ucus:['DavidRasche','CC0']
+  doku_mermer:['Jebulon','CC0'], doku_kirec:['Titus Tscharntke','Kamu malı'], doku_tas:['Titus Tscharntke','Kamu malı'],
+  oturan_a:['Darius Baužys','CC BY 3.0'], oturan_c:['Stephan Sprinz','CC BY 4.0'], oturan_b:['Romzig','CC0'], ucus:['DavidRasche','CC0']
 };
 const FB_GORSEL = {}; /* ad → { img, orta, agir, hazir } */
 function fbGorsel(ad, uzanti){
@@ -12050,16 +12051,24 @@ function fbGorsel(ad, uzanti){
 }
 /* küçült-büyüt bulanıklığı: her tarayıcıda çalışır (ctx.filter gerekmez) */
 function fbBulanik(img, k){
-  const w = Math.max(8, Math.round(img.width/k)), h = Math.max(8, Math.round(img.height/k));
-  const a = document.createElement('canvas'); a.width = Math.max(8, w*2); a.height = Math.max(8, h*2);
+  /* gerçek gauss bulanıklığı (ctx.filter) varsa onu, yoksa küçült-büyüt yöntemini kullan */
+  const s = .5, w = Math.max(8, Math.round(img.width*s)), h = Math.max(8, Math.round(img.height*s));
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+  if(typeof x.filter === 'string'){
+    x.filter = `blur(${(k*1.15).toFixed(1)}px)`; const p = k*3;   /* kenarlar kararmasın: taşırarak çiz */
+    x.drawImage(img, -p, -p, w + 2*p, h + 2*p); x.filter = 'none';
+    if(x.filter === 'none') return c;
+  }
+  const ww = Math.max(8, Math.round(img.width/k)), hh = Math.max(8, Math.round(img.height/k));
+  const a = document.createElement('canvas'); a.width = Math.max(8, ww*2); a.height = Math.max(8, hh*2);
   a.getContext('2d').drawImage(img, 0, 0, a.width, a.height);
-  const b = document.createElement('canvas'); b.width = w; b.height = h;
-  const x = b.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(a, 0, 0, w, h);
+  const b = document.createElement('canvas'); b.width = ww; b.height = hh;
+  const y = b.getContext('2d'); y.imageSmoothingQuality = 'high'; y.drawImage(a, 0, 0, ww, hh);
   return b;
 }
 function fbHazirla(V){ /* filmi oynatmadan/kaydetmeden önce görselleri bekle */
-  const adlar = V.duraklar.map(d=>d.foto.f).concat(['sap_ugur','sap_bos','ucus']);
-  return Promise.all(adlar.map(a=>fbGorsel(a, a.startsWith('sap_')||a==='ucus' ? '.png' : '.jpg').soz || Promise.resolve()));
+  const adlar = V.duraklar.map(d=>d.foto.f).concat([...new Set(V.duraklar.map(d=>'doku_' + (d.foto.yuzey||'kirec')))], ['ucus'], FB_OTURAN);
+  return Promise.all(adlar.map(a=>fbGorsel(a, a==='ucus' || a.startsWith('oturan') ? '.png' : '.jpg').soz || Promise.resolve()));
 }
 function fbVeri(){
   const v = kunyeVeri(), duraklar = [];
@@ -12083,61 +12092,110 @@ function fbVeri(){
   return Object.assign(v, { duraklar:sec, n, P, GIRIS, CIKIS, sure: GIRIS + n*P + CIKIS, bos: ornek, ornek, filmSehir: sehirler });
 }
 /* görseli kadraja "cover" yerleştir; z: yakınlaşma, kx/ky: kayma (-1..1) */
-function fbCiz(ctx, kaynak, foto, z, kx, ky, alfa){
+function fbCiz(ctx, kaynak, foto, z, kx, ky, alfa, dy){
   if(!kaynak || alfa <= 0) return;
   const W = FM_W, H = FM_H, iw = kaynak.width, ih = kaynak.height;
   const s = Math.max(W/iw, H/ih)*z, dw = iw*s, dh = ih*s;
   const fx = foto ? foto.fx : .5, fy = foto ? foto.fy : .5;
   let x = W/2 - dw*fx + kx*(dw - W)/2*.9, y = H/2 - dh*fy + ky*(dh - H)/2*.9;
-  x = Math.min(0, Math.max(W - dw, x)); y = Math.min(0, Math.max(H - dh, y));
+  x = Math.min(0, Math.max(W - dw, x)); y = Math.min(0, Math.max(H - dh, y)) + (dy || 0);
   ctx.globalAlpha = alfa; ctx.drawImage(kaynak, x, y, dw, dh); ctx.globalAlpha = 1;
 }
 /* odak düzeyi b: 0 net · 1 orta · 2 ağır bulanık (katmanlar arası geçiş) */
-function fbMekan(ctx, d, z, kx, ky, b, alfa){
+function fbMekan(ctx, d, z, kx, ky, b, alfa, dy){
   const g = FB_GORSEL[d.foto.f];
   if(!g || !g.hazir){ ctx.globalAlpha = alfa; const gr = ctx.createLinearGradient(0,0,0,FM_H); gr.addColorStop(0,'#3a3226'); gr.addColorStop(1,'#14100b'); ctx.fillStyle = gr; ctx.fillRect(0,0,FM_W,FM_H); ctx.globalAlpha = 1; return; }
-  if(b <= 1){ fbCiz(ctx, g.img, d.foto, z, kx, ky, alfa); if(b > 0) fbCiz(ctx, g.orta, d.foto, z, kx, ky, alfa*b); }
-  else { fbCiz(ctx, g.orta, d.foto, z, kx, ky, alfa); fbCiz(ctx, g.agir, d.foto, z, kx, ky, alfa*Math.min(1, b-1)); }
+  if(b <= 1){ fbCiz(ctx, g.img, d.foto, z, kx, ky, alfa, dy); if(b > 0) fbCiz(ctx, g.orta, d.foto, z, kx, ky, alfa*b, dy); }
+  else { fbCiz(ctx, g.orta, d.foto, z, kx, ky, alfa, dy); fbCiz(ctx, g.agir, d.foto, z, kx, ky, alfa*Math.min(1, b-1), dy); }
 }
 const fbE = { io:t=>t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2, o:t=>1-Math.pow(1-t,3), i:t=>t*t*t, c:t=>Math.max(0,Math.min(1,t)) };
 /* uğur böceği: sap (alttan girer, rüzgârda sallanır), uçan kare, konmuş kare */
+/* yüzey: mekâna uygun taş korkuluk (perspektifli üst yüz + ön yüz), odak bandı böceğin durduğu çizgide.
+   Bir kez üretilir (malzeme başına), her karede tek drawImage. */
+const FB_YUZEY = {};
+const FB_LY = 760, FB_UST = 470, FB_ODAK = 300;   /* korkuluk tuvali yüksekliği, üst yüz derinliği, odak çizgisi */
+function fbYuzey(m){
+  if(FB_YUZEY[m]) return FB_YUZEY[m];
+  const g = FB_GORSEL['doku_' + m]; if(!g || !g.hazir) return null;
+  const T = g.img, Tb = fbBulanik(T, 9), W = FM_W;
+  const katman = (kaynak)=>{ const c = document.createElement('canvas'); c.width = W; c.height = FB_LY; const x = c.getContext('2d'); x.imageSmoothingQuality = 'high';
+    const tw = kaynak.width, th = kaynak.height, sk = tw / T.width;
+    for(let y = 0; y < FB_UST; y += 2){                       /* üst yüz: uzak satırlar sıkışık, yakınlar büyük */
+      const t = y / FB_UST, v0 = th*(.1 + .32*Math.pow(t, 1.6)), v1 = th*(.1 + .32*Math.pow(Math.min(1, t + 2/FB_UST), 1.6));
+      const gen = tw*(.95 - .45*t), sx = (tw - gen)/2;
+      x.drawImage(kaynak, sx, v0, gen, Math.max(1*sk, v1 - v0), 0, y, W, 2.2);
+    }
+    /* ön yüz: dikey, gölgede */
+    x.drawImage(kaynak, tw*.25, th*.45, tw*.5, th*.25, 0, FB_UST, W, FB_LY - FB_UST);
+    return c; };
+  const net = katman(T), bul = katman(Tb);
+  const c = document.createElement('canvas'); c.width = W; c.height = FB_LY; const x = c.getContext('2d');
+  x.drawImage(bul, 0, 0);
+  /* net katman yalnız odak bandında */
+  const mk = document.createElement('canvas'); mk.width = W; mk.height = FB_LY; const mx = mk.getContext('2d');
+  mx.drawImage(net, 0, 0); mx.globalCompositeOperation = 'destination-in';
+  const gm = mx.createLinearGradient(0, 0, 0, FB_LY); gm.addColorStop(0,'rgba(0,0,0,0)'); gm.addColorStop((FB_ODAK - 170)/FB_LY,'rgba(0,0,0,0)');
+  gm.addColorStop(FB_ODAK/FB_LY,'rgba(0,0,0,1)'); gm.addColorStop((FB_ODAK + 120)/FB_LY,'rgba(0,0,0,0)'); gm.addColorStop(1,'rgba(0,0,0,0)');
+  mx.fillStyle = gm; mx.fillRect(0, 0, W, FB_LY); x.drawImage(mk, 0, 0);
+  /* ışık: uzak kenar hafif açık, yakın koyu; ön yüz gölgede; kenar pahı ışığı */
+  const l = x.createLinearGradient(0, 0, 0, FB_UST); l.addColorStop(0,'rgba(255,248,236,.10)'); l.addColorStop(.6,'rgba(0,0,0,0)'); l.addColorStop(1,'rgba(0,0,0,.18)');
+  x.fillStyle = l; x.fillRect(0, 0, W, FB_UST);
+  x.fillStyle = 'rgba(12,8,4,.55)'; x.fillRect(0, FB_UST, W, FB_LY - FB_UST);
+  const p = x.createLinearGradient(0, FB_UST - 14, 0, FB_UST + 18); p.addColorStop(0,'rgba(255,250,240,0)'); p.addColorStop(.45,'rgba(255,250,240,.22)'); p.addColorStop(1,'rgba(0,0,0,0)');
+  x.fillStyle = p; x.fillRect(0, FB_UST - 14, W, 32);
+  const yan = x.createLinearGradient(0, 0, W, 0); yan.addColorStop(0,'rgba(0,0,0,.28)'); yan.addColorStop(.25,'rgba(0,0,0,0)'); yan.addColorStop(.75,'rgba(0,0,0,0)'); yan.addColorStop(1,'rgba(0,0,0,.28)');
+  x.fillStyle = yan; x.fillRect(0, 0, W, FB_LY);
+  /* uzak kenar: arka plana yumuşak geçiş (odak dışı) */
+  x.globalCompositeOperation = 'destination-in';
+  const u = x.createLinearGradient(0, 0, 0, FB_LY); u.addColorStop(0,'rgba(0,0,0,0)'); u.addColorStop(46/FB_LY,'rgba(0,0,0,1)'); u.addColorStop(1,'rgba(0,0,0,1)');
+  x.fillStyle = u; x.fillRect(0, 0, W, FB_LY); x.globalCompositeOperation = 'source-over';
+  return (FB_YUZEY[m] = c);
+}
+const FB_OTURAN = ['oturan_a','oturan_c','oturan_b'];
+/* oturan karede ayakların değdiği nokta (genişliğe/yüksekliğe oran) ve ekrandaki gövde genişliği */
+const FB_OTUR = { oturan_a:{ ax:.5, ay:.93, gen:330 }, oturan_c:{ ax:.55, ay:.97, gen:380 }, oturan_b:{ ax:.52, ay:.9, gen:300 } };
 function fbSahne(ctx, d, u, T){
-  /* u: durağın içindeki zaman (0..P) */
-  const sap = FB_GORSEL.sap_bos, ugr = FB_GORSEL.sap_ugur, ucus = FB_GORSEL.ucus;
-  if(!sap || !sap.hazir || !ugr || !ugr.hazir || !ucus || !ucus.hazir) return;
-  const sol = d.i % 2 === 1;                    /* tek duraklarda ayna */
-  const giris = fbE.c((u - 1.5)/.8), cik = fbE.c((u - 3.7)/.5);
+  const ucus = FB_GORSEL.ucus, ot = FB_OTURAN[d.i % FB_OTURAN.length], og = FB_GORSEL[ot], o = FB_OTUR[ot];
+  const yz = fbYuzey(d.foto.yuzey || 'kirec');
+  if(!yz || !ucus || !ucus.hazir || !og || !og.hazir) return;
+  const sol = d.i % 2 === 1;
+  /* kamera aşağı eğilir: korkuluk alttan girer; sonda geri iner */
+  const giris = fbE.io(fbE.c((u - 1.45)/.85)), cik = fbE.io(fbE.c((u - 3.7)/.5));
   if(giris <= 0) return;
-  const sc = 1.5, sw = sap.img.width*sc, sh = sap.img.height*sc;
-  const tabanX = sol ? FM_W*.64 : FM_W*.36, tabanY = FM_H + 30 + (1 - fbE.o(giris))*300 + fbE.i(cik)*420;
-  const salla = Math.sin(T*1.7 + d.i)*.012 + Math.sin(T*3.1)*.004 + (sol ? .05 : -.05);
-  const kon = 2.62, kalk = 3.6;
-  const konmus = u >= kon && u < kalk + .04;
-  const net = fbE.c((u - 1.8)/.5);
-  ctx.save(); ctx.translate(tabanX, tabanY); if(sol) ctx.scale(-1, 1); ctx.rotate(salla);
-  const x0 = -sw*.25, y0 = -sh;
-  const govde = ctx.getTransform().transformPoint(new DOMPoint(x0 + 228*sc, y0 + 217*sc)); /* böceğin gövdesi (kırpımda) */
-  const sapG = konmus ? ugr : sap, sapA = 1 - fbE.c((u - 3.75)/.35);
-  ctx.globalAlpha = sapA;
-  if(net < 1){ ctx.globalAlpha = (1 - net)*sapA; ctx.drawImage(sapG.orta, x0, y0, sw, sh); }
-  ctx.globalAlpha = net*sapA; ctx.drawImage(sapG.img, x0, y0, sw, sh); ctx.globalAlpha = 1;
-  ctx.restore();
-  /* konma/kalkış anında kısa geçiş (uçan kare ↔ konmuş kare) */
-  const gecis = u >= kon && u < kon + .08 ? 1 - (u - kon)/.08 : (u >= kalk && u < kalk + .08 ? (u - kalk)/.08 : 0);
+  const ust = FM_H - FB_LY*giris + FB_LY*cik*.9 + 40;   /* korkuluğun ekrandaki üst kenarı */
+  ctx.drawImage(yz, 0, ust);
+  /* böceğin değdiği nokta: odak çizgisi üzerinde */
+  const px = sol ? FM_W*.6 : FM_W*.42, py = ust + FB_ODAK;
+  const kon = 2.6, kalk = 3.55;
+  const gecis = u >= kon && u < kon + .1 ? 1 - (u - kon)/.1 : (u >= kalk && u < kalk + .1 ? (u - kalk)/.1 : 0);
+  const otur = u >= kon && u < kalk + .1;
+  /* temas gölgesi: böcek yaklaştıkça koyulaşır */
+  const yak = otur ? 1 : (u < kon ? fbE.c((u - 2.0)/(kon - 2.0)) : 1 - fbE.c((u - kalk)/.4));
+  if(yak > 0){ ctx.save(); ctx.translate(px + 18, py + 4); ctx.scale(1, .22);
+    const r = o.gen*.62*(1.6 - .6*yak), gs = ctx.createRadialGradient(0,0,0,0,0,r); gs.addColorStop(0,`rgba(8,5,2,${.55*yak})`); gs.addColorStop(.6,`rgba(8,5,2,${.25*yak})`); gs.addColorStop(1,'rgba(8,5,2,0)');
+    ctx.fillStyle = gs; ctx.beginPath(); ctx.arc(0,0,r,0,Math.PI*2); ctx.fill(); ctx.restore(); }
+  if(otur){
+    const im = og.img, s = o.gen/im.width*(1 + .015*Math.sin(T*2.2)), w = im.width*s, h = im.height*s;
+    ctx.save(); ctx.translate(px, py); if(sol) ctx.scale(-1, 1); ctx.rotate(Math.sin(T*.9 + d.i)*.02);
+    ctx.globalAlpha = u < kalk ? 1 : 1 - gecis; ctx.drawImage(im, -w*o.ax, -h*o.ay, w, h); ctx.restore(); ctx.globalAlpha = 1;
+  }
+  /* uçan uğur böceği */
   let ux = null, uy = 0, us = 1, ua = 0, ual = 1;
-  if(u > 1.7 && u < kon + .08){
-    const k = fbE.c((u - 1.75)/(kon - 1.75)), e = fbE.o(k);
-    const bx = sol ? -300 : FM_W + 300, by = -260;
-    ux = bx + (govde.x - bx)*e + Math.sin(k*9)*30*(1 - k); uy = by + (govde.y - 30 - by)*e + Math.cos(k*7)*22*(1 - k);
-    us = .35 + .95*e*e; ua = (sol ? .4 : -.4)*(1 - k); ual = u < kon ? 1 : gecis;
+  const govdeY = py - o.gen*.38;
+  if(u > 1.65 && u < kon + .1){
+    const k = fbE.c((u - 1.7)/(kon - 1.7)), e = fbE.o(k);
+    const bx = sol ? FM_W + 300 : -300, by = ust - 700;
+    ux = bx + (px - bx)*e + Math.sin(k*9)*30*(1 - k); uy = by + (govdeY - by)*e + Math.cos(k*7)*22*(1 - k);
+    us = .3 + .58*e*e; ua = (sol ? -.4 : .4)*(1 - k); ual = u < kon ? 1 : gecis;
   } else if(u >= kalk && u < kalk + .7){
     const k = fbE.i(fbE.c((u - kalk)/.55));
-    ux = govde.x + (sol ? 1 : -1)*k*950; uy = govde.y - 30 - k*1600; us = 1.3 + k*1.2; ua = (sol ? -.35 : .35)*k; ual = u < kalk + .08 ? gecis : 1;
+    ux = px + (sol ? -1 : 1)*k*900; uy = govdeY - k*1500; us = .88 + k*1.0; ua = (sol ? .35 : -.35)*k; ual = u < kalk + .1 ? 1 - (1 - gecis) : 1;
+    if(u < kalk + .1) ual = gecis;
   }
   if(ux !== null && ual > 0){
-    const im = ucus.img, w = im.width*us, h = im.height*us, cirp = Math.sin(T*90)*.07, ax = -w*.48, ay = -h*.6; /* çapa: göğüs */
-    ctx.save(); ctx.translate(ux, uy); ctx.rotate(ua); if(sol) ctx.scale(-1, 1);
-    ctx.globalAlpha = ual*.4; ctx.drawImage(ucus.orta, ax - 6, ay - 10, w + 12, h*(1 + cirp) + 12);  /* kanat çırpma bulanıklığı */
+    const im = ucus.img, w = im.width*us, h = im.height*us, cirp = Math.sin(T*90)*.07, ax = -w*.48, ay = -h*.6;
+    ctx.save(); ctx.translate(ux, uy); ctx.rotate(ua); if(!sol) ctx.scale(-1, 1);
+    ctx.globalAlpha = ual*.4; ctx.drawImage(ucus.orta, ax - 6, ay - 10, w + 12, h*(1 + cirp) + 12);
     ctx.globalAlpha = ual; ctx.drawImage(im, ax, ay, w, h*(1 - cirp*.5)); ctx.restore(); ctx.globalAlpha = 1;
   }
 }
@@ -12175,8 +12233,9 @@ function fbKare(ctx, V, t){
     const i = Math.min(V.n - 1, Math.floor((t - V.GIRIS)/P)), d = D[i], u = t - d.t0;
     /* mekân: Ken Burns + odak kayması (sap girerken bulanır) */
     const kb = u/P, z = 1.04 + .1*kb, kx = d.foto.yon*(-.6 + 1.2*kb);
-    const odak = fbE.io(fbE.c((u - 1.5)/.9)) * (1 - fbE.io(fbE.c((u - 3.8)/.4)))*2;
-    fbMekan(ctx, d, z, kx, 0, odak, 1);
+    const odak = fbE.io(fbE.c((u - 1.4)/.9)) * (1 - fbE.io(fbE.c((u - 3.75)/.4)))*2;
+    const kaldir = fbE.io(fbE.c((u - 1.45)/.85))*(1 - fbE.io(fbE.c((u - 3.7)/.5)));
+    fbMekan(ctx, d, z, kx, 0, odak, 1, -kaldir*(d.foto.my != null ? d.foto.my : 400));
     /* sonraki durağa çapraz geçiş */
     if(i < V.n - 1 && u > P - .45){ const dn = D[i+1]; fbMekan(ctx, dn, 1.04, dn.foto.yon*-.6, 0, 0, fbE.io((u - (P - .45))/.45)); }
     fbSahne(ctx, d, u, t);
@@ -12206,7 +12265,7 @@ function fbKare(ctx, V, t){
     filmYazi(ctx, V.ad ? V.ad : '', W/2, 1100, '600 28px system-ui, sans-serif', 'rgba(255,244,228,.8)', 'center', 2);
     /* künye (CC BY gereği): sadece filmde geçen fotoğraflar + uğur böceği */
     const g3 = fbE.c((k - 3)/.6); ctx.globalAlpha = g3*.85;
-    const adlar = [...new Set(D.map(d=>d.foto.f))].concat(['sap_ugur','ucus']);
+    const adlar = [...new Set(D.map(d=>d.foto.f))].concat([...new Set(D.map(d=>FB_OTURAN[d.i % FB_OTURAN.length]))], ['ucus'], [...new Set(D.map(d=>'doku_' + (d.foto.yuzey||'kirec')))]);
     const satir = adlar.map(a=>`${FB_KUNYE[a][0]} (${FB_KUNYE[a][1]})`).join(' · ');
     filmYazi(ctx, 'FOTOĞRAFLAR · WIKIMEDIA COMMONS · KIRPILDI VE RENK DÜZENLENDİ', W/2, 1640, '700 17px system-ui, sans-serif', 'rgba(255,244,228,.8)', 'center', 3);
     ctx.font = '500 19px system-ui, sans-serif'; const kelime = satir.split(' · '); let s = '', y = 1680;

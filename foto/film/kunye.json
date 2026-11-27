@@ -107,6 +107,33 @@
   "en": 5951,
   "boy": 4417
  },
+ "ugur_yaprak": {
+  "dosya": "P1170487 Coccinella septempunctata.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:P1170487_Coccinella_septempunctata.jpg",
+  "lisans": "CC BY 3.0",
+  "lisansUrl": "https://creativecommons.org/licenses/by/3.0",
+  "yazar": "Darius Baužys",
+  "en": 2684,
+  "boy": 2013
+ },
+ "ugur_papatya": {
+  "dosya": "Marienkäfer (März 2026) 3.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Marienk%C3%A4fer_(M%C3%A4rz_2026)_3.jpg",
+  "lisans": "CC0",
+  "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "yazar": "Romzig",
+  "en": 4590,
+  "boy": 3060
+ },
+ "ugur_cicek": {
+  "dosya": "Siebenpunkt-Marienkäfer (Coccinella septempunctata) auf Blüte im FFH-Gebiet \"Viernheimer Waldheide und angrenzende Flächen\".jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Siebenpunkt-Marienk%C3%A4fer_(Coccinella_septempunctata)_auf_Bl%C3%BCte_im_FFH-Gebiet_%22Viernheimer_Waldheide_und_angrenzende_Fl%C3%A4chen%22.jpg",
+  "lisans": "CC BY 4.0",
+  "lisansUrl": "https://creativecommons.org/licenses/by/4.0",
+  "yazar": "Stephan Sprinz",
+  "en": 5568,
+  "boy": 3712
+ },
  "ucus": {
   "dosya": "Marienkäfer beim Abheben.jpg",
   "sayfa": "https://commons.wikimedia.org/wiki/File:Marienk%C3%A4fer_beim_Abheben.jpg",
@@ -116,13 +143,31 @@
   "en": 4288,
   "boy": 2854
  },
- "ucus2": {
-  "dosya": "Ready for take off (13036075534).jpg",
-  "sayfa": "https://commons.wikimedia.org/wiki/File:Ready_for_take_off_(13036075534).jpg",
-  "lisans": "CC BY 2.0",
-  "lisansUrl": "https://creativecommons.org/licenses/by/2.0",
-  "yazar": "Alias 0591 from the Netherlands",
-  "en": 3589,
-  "boy": 2393
+ "doku_mermer": {
+  "dosya": "Marble Kymi Euboea Greece.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Marble_Kymi_Euboea_Greece.jpg",
+  "lisans": "CC0",
+  "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "yazar": "Jebulon",
+  "en": 6000,
+  "boy": 4000
+ },
+ "doku_kirec": {
+  "dosya": "Sawn limestone texture.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Sawn_limestone_texture.jpg",
+  "lisans": "Public domain",
+  "lisansUrl": "",
+  "yazar": "Titus Tscharntke",
+  "en": 2560,
+  "boy": 1920
+ },
+ "doku_tas": {
+  "dosya": "Cracked stones pattern.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Cracked_stones_pattern.jpg",
+  "lisans": "Public domain",
+  "lisansUrl": "",
+  "yazar": "Titus Tscharntke",
+  "en": 2048,
+  "boy": 1536
  }
 }

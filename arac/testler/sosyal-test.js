@@ -89,7 +89,7 @@ const msg = d=>(d.getElementById('spMsg')||{}).textContent||'';
   const birinci = X.w.eval("[...COUNTRY_CITIES.tr.find(c=>c.id==='istanbul').days[0].stops, ...COUNTRY_CITIES.it.find(c=>c.id==='roma').days[0].stops].map(s=>s.name)").filter(n=>fotoAd.includes(n));
   ok('belgesel: sadece fotoğrafı olan tamamlanmış duraklar, rota sırasıyla', !BV.ornek && BV.n===birinci.length && BV.duraklar.every((d,i)=>birinci[i].startsWith(d.ad)), BV.duraklar.map(d=>d.ad).join(','));
   ok('belgesel: fotoğrafı olmayan durak filme girmez', !BV.duraklar.some(d=>/Hipodrom/.test(d.ad)));
-  ok('belgesel: her fotoğrafın künyesi var (yazar + lisans)', X.w.eval("Object.values(FB_FOTO).every(f=>FB_KUNYE[f.f] && /^(CC0|CC BY [0-9.]+)$/.test(FB_KUNYE[f.f][1]))") && X.w.eval("['sap_ugur','ucus'].every(k=>FB_KUNYE[k])"));
+  ok('belgesel: her fotoğrafın künyesi var (yazar + lisans)', X.w.eval("Object.values(FB_FOTO).every(f=>FB_KUNYE[f.f] && /^(CC0|Kamu malı|CC BY [0-9.]+)$/.test(FB_KUNYE[f.f][1]))") && X.w.eval("FB_OTURAN.concat(['ucus']).every(k=>FB_KUNYE[k])"));
   ok('belgesel: süre = açılış + durak başı 4,2 sn + kapanış; zamanlar sıralı', Math.abs(BV.sure - (BV.GIRIS + BV.n*BV.P + BV.CIKIS)) < 1e-6 && BV.duraklar.every((d,i)=>!i || d.t0>BV.duraklar[i-1].t0));
   X.w.eval(`(()=>{ for(const cc of ['tr','it','gr']) for(const c of COUNTRY_CITIES[cc]){ if(!c.days) continue; const o=doneCache[c.id]=doneCache[c.id]||{}; c.days.forEach(d=>d.stops.forEach((s,i)=>o[d.day+'-'+i]=true)); } })()`);
   const BT = X.w.fbVeri();

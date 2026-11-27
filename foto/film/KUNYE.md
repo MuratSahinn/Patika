@@ -1,7 +1,7 @@
 # Yolculuk filmi fotoğrafları
 
 Kaynak: Wikimedia Commons. Hepsi CC0 / kamu malı ya da CC BY (yalnızca atıf; "benzer şekilde paylaş" şartı olanlar kullanılmadı).
-Değişiklik: yeniden boyutlandırıldı, hafif kontrast/renk düzenlendi; uğur böceği ve sap arka planından ayrıldı. Atıf filmin sonunda da gösterilir.
+Değişiklik: yeniden boyutlandırıldı, hafif kontrast/renk düzenlendi; uğur böcekleri arka planından ayrıldı. Atıf filmin sonunda da gösterilir.
 
 | Dosya | Yazar | Lisans | Kaynak |
 |---|---|---|---|
@@ -18,4 +18,9 @@ Değişiklik: yeniden boyutlandırıldı, hafif kontrast/renk düzenlendi; uğur
 | trevi.jpg | Wilfredor | CC0 | https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg |
 | parthenon.jpg | Jebulon | CC0 | https://commons.wikimedia.org/wiki/File:Parthenon_east_side_Acropolis_Athens,_Greece.jpg |
 | ucus.png | DavidRasche | CC0 | https://commons.wikimedia.org/wiki/File:Marienk%C3%A4fer_beim_Abheben.jpg |
-| sap_ugur.png, sap_bos.png | Alias 0591 from the Netherlands | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ready_for_take_off_(13036075534).jpg |
+| oturan_a.png | Darius Baužys | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:P1170487_Coccinella_septempunctata.jpg |
+| oturan_c.png | Stephan Sprinz | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Siebenpunkt-Marienk%C3%A4fer_(Coccinella_septempunctata)_auf_Bl%C3%BCte_im_FFH-Gebiet_%22Viernheimer_Waldheide_und_angrenzende_Fl%C3%A4chen%22.jpg |
+| oturan_b.png | Romzig | CC0 | https://commons.wikimedia.org/wiki/File:Marienk%C3%A4fer_(M%C3%A4rz_2026)_3.jpg |
+| doku_mermer.jpg | Jebulon | CC0 | https://commons.wikimedia.org/wiki/File:Marble_Kymi_Euboea_Greece.jpg |
+| doku_kirec.jpg | Titus Tscharntke | Public domain | https://commons.wikimedia.org/wiki/File:Sawn_limestone_texture.jpg |
+| doku_tas.jpg | Titus Tscharntke | Public domain | https://commons.wikimedia.org/wiki/File:Cracked_stones_pattern.jpg |

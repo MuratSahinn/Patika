@@ -1,0 +1,29 @@
+{
+ "doku_mermer": {
+  "dosya": "Marble Kymi Euboea Greece.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Marble_Kymi_Euboea_Greece.jpg",
+  "lisans": "CC0",
+  "lisansUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "yazar": "Jebulon",
+  "en": 6000,
+  "boy": 4000
+ },
+ "doku_kirec": {
+  "dosya": "Sawn limestone texture.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Sawn_limestone_texture.jpg",
+  "lisans": "Public domain",
+  "lisansUrl": "",
+  "yazar": "Titus Tscharntke",
+  "en": 2560,
+  "boy": 1920
+ },
+ "doku_tas": {
+  "dosya": "Cracked stones pattern.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Cracked_stones_pattern.jpg",
+  "lisans": "Public domain",
+  "lisansUrl": "",
+  "yazar": "Titus Tscharntke",
+  "en": 2048,
+  "boy": 1536
+ }
+}
