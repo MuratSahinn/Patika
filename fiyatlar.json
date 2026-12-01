@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated": "2026-11-19",
+ "generated": "2026-12-01",
  "cities": {
   "mikonos": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · adalar için kaynak aralığının alt ucu, ortası ve üst ucu (2 kişi paylaşımlı)",
    "tierNoteY": "Taverna, KTEL otobüsü ve köy pansiyonuyla alt uca yaklaşırsın.",
    "tiers": [
@@ -68,7 +68,7 @@
    ]
   },
   "girit": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · adalar için kaynak aralığının alt ucu, ortası ve üst ucu (2 kişi paylaşımlı)",
    "tierNoteY": "Taverna, KTEL otobüsü ve köy pansiyonuyla alt uca yaklaşırsın.",
    "tiers": [
@@ -95,13 +95,14 @@
      "t": "r",
      "n": "Samaria Kanyonu",
      "p": "10 €",
-     "s": "5 €’dan 10 €’ya çıktı"
+     "s": "5 €’dan 10 €’ya çıktı · 1 Kasım 2026–9 Nisan 2027 arası kapalı"
     },
     {
      "c": "ticket",
      "t": "r",
      "n": "Hanya Arkeoloji Müzesi",
-     "p": "15 €"
+     "p": "15 €",
+     "s": "İndirimli 8 € · Salı kapalı (kış)"
     }
    ],
    "tips": [
@@ -135,6 +136,14 @@
     [
      "Acropolis tickets & free days 2026 — Athens Travel Guides",
      "https://athenstravelguides.com/posts/acropolis-tickets-visiting-guide/"
+    ],
+    [
+     "Hanya Arkeoloji Müzesi — Hellenic Heritage",
+     "https://hh.gr/en/destinations/chania-museum/"
+    ],
+    [
+     "Samaria resmi bilet sitesi — NECCA",
+     "https://samaria-tickets.necca.gov.gr/"
     ]
    ]
   },
@@ -320,7 +329,7 @@
    ]
   },
   "nafplio": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · ana kara için kaynak aralığının alt ucu, ortası ve üst ucu (2 kişi paylaşımlı)",
    "tierNoteY": "Souvlaki, günün menüsü ve otobüsle alt uca yaklaşırsın.",
    "tiers": [
@@ -537,7 +546,7 @@
    ]
   },
   "paros": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · adalar için kaynak aralığının alt ucu, ortası ve üst ucu (2 kişi paylaşımlı)",
    "tierNoteY": "Taverna, KTEL otobüsü ve köy pansiyonuyla alt uca yaklaşırsın.",
    "tiers": [
@@ -586,7 +595,7 @@
    ]
   },
   "delfi": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · ana kara için kaynak aralığının alt ucu, ortası ve üst ucu (2 kişi paylaşımlı)",
    "tierNoteY": "Souvlaki, günün menüsü ve otobüsle alt uca yaklaşırsın.",
    "tiers": [
@@ -707,7 +716,7 @@
    ]
   },
   "venedik": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · ara sezon · kaynak USD veriyor",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -807,7 +816,7 @@
    ]
   },
   "milano": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -834,7 +843,7 @@
      "t": "r",
      "n": "Son Akşam Yemeği (Cenacolo)",
      "p": "15 €",
-     "s": "15 dakikalık giriş · rehberli 25 € · satışlar 3 ayda bir açılıyor"
+     "s": "15 dakikalık giriş · rehberli tur +8 € (toplam 23 €) · satışlar 3 ayda bir açılıyor"
     },
     {
      "c": "ticket",
@@ -883,6 +892,10 @@
     [
      "Cost of museum tickets in Italy 2026 — Italy Planner",
      "https://italyplanner.com/cost-of-museum-tickets-italy-2026.html"
+    ],
+    [
+     "Cenacolo Vinciano — bilgi (resmi)",
+     "https://cenacolovinciano.org/en/info/"
     ]
    ]
   },
@@ -932,7 +945,7 @@
    ]
   },
   "napoli": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu; güney ve Sicilya genelde daha uygun",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1122,7 +1135,7 @@
    ]
   },
   "pisa": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1232,7 +1245,7 @@
    ]
   },
   "verona": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1288,7 +1301,7 @@
    ]
   },
   "bologna": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1344,7 +1357,7 @@
    ]
   },
   "cinqueterre": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu; bu bölge ortalamadan pahalı",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1491,7 +1504,7 @@
    ]
   },
   "taormina": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu; güney ve Sicilya genelde daha uygun",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1519,7 +1532,7 @@
      "n": "Alcantara Kanyonu",
      "p": "7–13 €",
      "pl": "özel park, asansörlü",
-     "y": "~1,50 €",
+     "y": "2 €",
      "yl": "belediye girişi, merdivenli",
      "s": "İkisi de aynı kanyona çıkıyor"
     }
@@ -1543,6 +1556,10 @@
     [
      "Is Italy Expensive? 2026 — The World Was Here First",
      "https://www.theworldwasherefirst.com/italy-trip-cost/"
+    ],
+    [
+     "Gole dell’Alcantara — Motta Camastra Belediyesi",
+     "https://comune.mottacamastra.me.it/vivere-il-comune/luoghi/gole-alcantara/"
     ]
    ]
   },
@@ -1653,7 +1670,7 @@
    ]
   },
   "dolomitler": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · İtalya geneli kaynak aralığının alt ucu, ortası ve üst ucu",
    "tierNoteY": "Barda ayakta kahve, öğle menüsü ve toplu taşımayla alt uca yaklaşırsın.",
    "tiers": [
@@ -1826,7 +1843,7 @@
    ]
   },
   "istanbul": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "intro": "İstanbul'da paranın çoğu giriş biletlerine ve Sultanahmet'te yenen yemeğe gider. T.C. kimliğin burada en büyük avantajın: aynı saray, yabancı ziyaretçinin ödediğinin küçük bir kısmı.",
    "tierNote": "Kişi başı · günlük · konaklama hariç · kaynak yabancı ziyaretçi fiyatlarıyla veriyor",
    "tierNoteY": "T.C. vatandaşı olarak bilet payın çok daha düşük; günlük bütçe bu aralığın altında kalır.",
@@ -1896,7 +1913,7 @@
      "t": "r",
      "n": "İstanbulkart · tek biniş",
      "p": "46,20 TL",
-     "s": "Kart 165 TL · vapur Eminönü–Kadıköy ~59 TL"
+     "s": "Kart 165 TL · vapur Eminönü–Kadıköy 65,21 TL"
     },
     {
      "c": "car",
@@ -1968,11 +1985,23 @@
     [
      "Müzekart ile 350’den fazla müze — Euronews",
      "https://tr.euronews.com/2026/11/09/muzekart-ile-350den-fazla-muze-ve-oren-yeri-bir-yil-boyunca-300-tl"
+    ],
+    [
+     "İstanbul toplu taşıma zammı (20 Temmuz 2026) — Gaste24",
+     "https://www.gaste24.com/istanbulda-toplu-ulasima-yuzde-10-zam-tam-bilet-4620-lira-oldu"
+    ],
+    [
+     "İstanbul toplu taşıma ücretleri — Karekod",
+     "https://www.karekod.org/blog/istanbul-toplu-tasima-ucretleri-2022/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "kapadokya": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "intro": "Kapadokya'da bütçeyi balon belirler: tek bir sabah, gezinin geri kalanı kadar tutabilir. İyi haber: vadilerin çoğu ücretsiz yürünüyor, balonları yerden izlemek de bedava.",
    "tierNote": "Kişi başı · günlük · 2026 başı fiyatlarıyla, enflasyon payı bırak",
    "tierNoteY": "T.C. vatandaşıysan ören yerleri Müzekart’la; bilet payı neredeyse sıfırlanır.",
@@ -2007,7 +2036,7 @@
      "n": "Göreme Açık Hava Müzesi",
      "p": "20 €",
      "y": "Müzekart",
-     "s": "Karanlık Kilise ayrı bilet (Müzekart’la 100 TL) · 2027 tarifesinde 22 €",
+     "s": "Karanlık Kilise ayrı bilet (Müzekart’la 100 TL; 2027 tarifesinde 125 TL) · 2027 tarifesinde 22 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -2025,7 +2054,7 @@
      "n": "Zelve–Paşabağlar",
      "p": "12 €",
      "y": "Müzekart",
-     "s": "Tek biletle iki ören yeri",
+     "s": "Tek biletle iki ören yeri · 2027 tarifesinde 13 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -2113,11 +2142,15 @@
     [
      "Cappadocia Travel Costs 2026 — ToursCE",
      "https://toursce.com/blog/cappadocia-travel-costs-explained-realistic-budget-guide-2026/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "roma": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "intro": "Roma pahalı görünür ama en güzel yanları bedava: çeşmeler, meydanlar, kiliseler. Para biletlere, oturarak içilen kahveye ve merkezdeki otellere gider.",
    "tierNote": "Kişi başı · günlük · konaklama dahil",
    "tierNoteY": "Yerel gibi gezersen (barda kahve, öğle menüsü, otobüs) aralığın alt ucuna yaklaşırsın.",
@@ -2154,7 +2187,7 @@
      "pl": "online",
      "y": "20 €",
      "yl": "gişede, sıraya girerek",
-     "s": "Online bilete 5 € rezervasyon ücreti ekleniyor"
+     "s": "Online bilete 5 € rezervasyon ücreti ekleniyor · 2027 tarifesinde 22 € (online 27 €), 1 Ocak’tan itibaren"
     },
     {
      "c": "ticket",
@@ -2256,11 +2289,15 @@
     [
      "Aumento biglietti ATAC — Telepass Moveo",
      "https://moveo.telepass.com/aumento-biglietti-atac-roma-oggi-guida/"
+    ],
+    [
+     "Vatikan Müzeleri ücretleri (resmi)",
+     "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html"
     ]
    ]
   },
   "floransa": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "intro": "Floransa küçük; ulaşıma neredeyse hiç para gitmez. Bütçeyi müzeler ve Duomo çevresindeki masalar belirler. Nehrin karşısına geçmek tek başına bir tasarruf.",
    "tierNote": "Kişi başı · günlük · uçak hariç",
    "tierNoteY": "Oltrarno’da yiyip ayın ilk pazarını yakalarsan aralığın alt ucuna inersin.",
@@ -2315,9 +2352,9 @@
     {
      "c": "car",
      "t": "r",
-     "n": "Otobüs / tramvay (70 dk)",
+     "n": "Otobüs / tramvay (90 dk)",
      "p": "2 €",
-     "s": "1 Ağustos 2026’dan beri"
+     "s": "1 Ağustos 2026’dan beri · araçta alınırsa 3 €"
     },
     {
      "c": "car",
@@ -2387,11 +2424,15 @@
     [
      "Italy Travel Costs 2026 — First Step to Adventure",
      "https://firststeptoadventure.com/italy-travel-costs-2026/"
+    ],
+    [
+     "Autolinee Toscane 2026 tarifeleri (resmi)",
+     "https://files.at-bus.it/s3fs-public/documents/Nuove%20tariffe%20AT%202026.pdf"
     ]
    ]
   },
   "santorini": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "intro": "Santorini'de en pahalı şey manzara: kaldera kenarında oda da yemek de birkaç katı. Akıllıcası karşı kıyıda kalıp manzaraya otobüsle ya da yürüyerek gitmek.",
    "tierNote": "Kişi başı · günlük · konaklama dahil · feribot hariç",
    "tierNoteY": "Kamari ya da Perissa’da kalıp KTEL ile gezersen hesaplı aralıkta kalırsın.",
@@ -2464,8 +2505,8 @@
      "c": "ticket",
      "t": "r",
      "n": "Akrotiri ören yeri",
-     "p": "12 €",
-     "s": "Fira teleferiği ~10 € (tek yön)"
+     "p": "20 €",
+     "s": "İndirimli 10 € · Salı kapalı (kış) · Fira teleferiği ~10 € (tek yön)"
     },
     {
      "c": "fork",
@@ -2516,11 +2557,19 @@
     [
      "Is Santorini Expensive? — My Santorini Transfer",
      "https://mysantorinitransfer.com/is-santorini-expensive/"
+    ],
+    [
+     "Akrotiri — Hellenic Heritage",
+     "https://hh.gr/en/destinations/akrotiri-thera/"
+    ],
+    [
+     "Kiklad antik alanları saat ve ücretleri — Yunan Kültür Bakanlığı",
+     "https://cyclades.culture.gov.gr/en/hours-prices/"
     ]
    ]
   },
   "atina": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "intro": "Atina'da sokak yemeği ve metro hâlâ ucuz: souvlaki birkaç euro, 90 dakikalık bilet 1,20 €. Pahalı olan tek tek alınan antik alan biletleri ve Plaka'daki masalar.",
    "tierNote": "Kişi başı · günlük · konaklama dahil",
    "tierNoteY": "Koukaki ve Pangrati’de yiyip metroyla gezersen hesaplı aralıkta kalırsın.",
@@ -2650,7 +2699,7 @@
    ]
   },
   "antalya": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -2678,7 +2727,8 @@
      "n": "Aspendos Tiyatrosu",
      "p": "15 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 16 €"
     },
     {
      "c": "ticket",
@@ -2686,7 +2736,8 @@
      "n": "Perge",
      "p": "11 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 12 €"
     },
     {
      "c": "ticket",
@@ -2694,7 +2745,8 @@
      "n": "Phaselis",
      "p": "10 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 11 €"
     },
     {
      "c": "ticket",
@@ -2702,7 +2754,8 @@
      "n": "Termessos",
      "p": "3 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 5 €"
     },
     {
      "c": "bed",
@@ -2737,11 +2790,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/1974-antalya-termessos-archeological-site/1974/4"
     ]
    ]
   },
   "bodrum": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -2769,7 +2830,8 @@
      "n": "Bodrum Sualtı Arkeoloji Müzesi (Kale)",
      "p": "20 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 22 €"
     },
     {
      "c": "ticket",
@@ -2806,6 +2868,10 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
@@ -2859,7 +2925,7 @@
    ]
   },
   "fethiye": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -2894,7 +2960,8 @@
      "n": "Kayaköy Ören Yeri",
      "p": "3 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 5 €"
     },
     {
      "c": "ticket",
@@ -2902,7 +2969,8 @@
      "n": "Tlos",
      "p": "3 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 5 €"
     }
    ],
    "tips": [
@@ -2932,11 +3000,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2187-mugla-kayakoy-archaeological-site/2187/4"
     ]
    ]
   },
   "kusadasi": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -2973,7 +3049,7 @@
      "n": "Efes Yamaçevler",
      "p": "15 €",
      "y": "200 TL",
-     "s": "Müzekart burada geçmiyor; T.C. vatandaşına Müzekart’la indirimli bilet",
+     "s": "Müzekart burada geçmiyor; T.C. vatandaşına Müzekart’la indirimli bilet · 2027 tarifesinde 16 € · Müzekart’la 225 TL",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -3011,6 +3087,10 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
@@ -3105,7 +3185,7 @@
    ]
   },
   "ankara": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3133,7 +3213,8 @@
      "n": "Anadolu Medeniyetleri Müzesi",
      "p": "12 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 13 €"
     }
    ],
    "tips": [
@@ -3165,11 +3246,15 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "mardin": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3197,7 +3282,7 @@
      "n": "Mardin Müzesi",
      "p": "7 €",
      "y": "Müzekart",
-     "s": "Pazartesi kapalı",
+     "s": "Pazartesi kapalı · 2027 tarifesinde 8 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -3232,11 +3317,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2148-mardin-museum/2148/4"
     ]
    ]
   },
   "trabzon": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3264,7 +3357,8 @@
      "n": "Sümela Manastırı",
      "p": "20 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 22 €"
     }
    ],
    "tips": [
@@ -3290,6 +3384,10 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
@@ -3339,7 +3437,7 @@
    ]
   },
   "konya": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3374,7 +3472,8 @@
      "n": "Karatay Medresesi (Çini Eserleri Müzesi)",
      "p": "3 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 5 €"
     }
    ],
    "tips": [
@@ -3400,11 +3499,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2128-konya-karatay-tile-works-museum/2128/4"
     ]
    ]
   },
   "sanliurfa": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3432,7 +3539,8 @@
      "n": "Göbeklitepe",
      "p": "20 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 22 €; canlandırma merkeziyle 23 €"
     },
     {
      "c": "ticket",
@@ -3468,11 +3576,15 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "gaziantep": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3500,7 +3612,8 @@
      "n": "Zeugma Mozaik Müzesi",
      "p": "12 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 13 €"
     }
    ],
    "tips": [
@@ -3526,11 +3639,15 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "alanya": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3558,7 +3675,8 @@
      "n": "Alanya Kalesi",
      "p": "12 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 13 €"
     },
     {
      "c": "bed",
@@ -3591,11 +3709,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/1960-antalya-alanya-castle/1960/4"
     ]
    ]
   },
   "pamukkale": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3623,7 +3749,7 @@
      "n": "Hierapolis + Pamukkale travertenleri",
      "p": "30 €",
      "y": "Müzekart",
-     "s": "Tek biletle ikisi birden",
+     "s": "Tek biletle ikisi birden · 2027 tarifesinde 35 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -3661,11 +3787,15 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "canakkale": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3693,7 +3823,7 @@
      "n": "Truva Ören Yeri + Truva Müzesi",
      "p": "27 €",
      "y": "Müzekart",
-     "s": "Tek biletle ikisi birden",
+     "s": "Tek biletle ikisi birden · 2027 tarifesinde 30 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     }
    ],
@@ -3720,6 +3850,14 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2020-canakkale-archaeological-site-of-troy/2020/4"
     ]
    ]
   },
@@ -3859,7 +3997,7 @@
    ]
   },
   "mersin": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -3887,7 +4025,8 @@
      "n": "Cennet ve Cehennem Obrukları",
      "p": "12 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 13 €"
     }
    ],
    "tips": [
@@ -3913,6 +4052,10 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
@@ -4007,7 +4150,7 @@
    ]
   },
   "kayseri": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4244,7 +4387,7 @@
    ]
   },
   "van": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4272,7 +4415,7 @@
      "n": "Akdamar Anıt Müzesi",
      "p": "12 €",
      "y": "Müzekart",
-     "s": "Adaya tekne ayrıca ödenir (Gevaş ve Edremit iskeleleri)",
+     "s": "Adaya tekne ayrıca ödenir (Gevaş ve Edremit iskeleleri) · 2027 tarifesinde 13 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -4281,7 +4424,8 @@
      "n": "Van Kalesi",
      "p": "3 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 5 €"
     }
    ],
    "tips": [
@@ -4307,6 +4451,14 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2254-van-castle/2254/4"
     ]
    ]
   },
@@ -4356,7 +4508,7 @@
    ]
   },
   "datca": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4384,7 +4536,8 @@
      "n": "Knidos",
      "p": "5 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 6 €"
     }
    ],
    "tips": [
@@ -4410,6 +4563,14 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2196-mugla-the-archaeological-site-of-knidos/2196/4"
     ]
    ]
   },
@@ -4459,7 +4620,7 @@
    ]
   },
   "assos": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4487,7 +4648,8 @@
      "n": "Assos Örenyeri",
      "p": "11 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 12 €"
     }
    ],
    "tips": [
@@ -4513,11 +4675,15 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "kars": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4545,7 +4711,8 @@
      "n": "Ani Örenyeri",
      "p": "8 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 9 €"
     }
    ],
    "tips": [
@@ -4571,11 +4738,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2108-kars-archaeological-site-of-ani/2108/4"
     ]
    ]
   },
   "adiyaman": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4603,7 +4778,8 @@
      "n": "Nemrut Dağı",
      "p": "10 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 11 €"
     }
    ],
    "tips": [
@@ -4629,11 +4805,15 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
     ]
    ]
   },
   "hatay": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı, şehre göre oynar",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4661,7 +4841,7 @@
      "n": "Hatay Arkeoloji Müzesi",
      "p": "11 €",
      "y": "Müzekart",
-     "s": "Bakanlık listesinde KAPALI",
+     "s": "Bakanlık listesinde KAPALI · 2027 tarifesinde 12 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     },
     {
@@ -4670,7 +4850,7 @@
      "n": "St. Pierre Kilisesi",
      "p": "8 €",
      "y": "Müzekart",
-     "s": "Bakanlık listesinde KAPALI",
+     "s": "Bakanlık listesinde KAPALI · 2027 tarifesinde 9 €",
      "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
     }
    ],
@@ -4695,11 +4875,19 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/2056-hatay-archaeology-museum/2056/4"
     ]
    ]
   },
   "kas": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "tierNote": "Kişi başı · günlük · uçak hariç · Türkiye geneli için kaynak aralığı; yaz sezonunda sahil kentleri üst uca yaklaşır",
    "tierNoteY": "T.C. vatandaşı olarak ören yeri ve müzeleri Müzekart’la gezersen bilet payın neredeyse sıfırlanır.",
    "tiers": [
@@ -4734,7 +4922,8 @@
      "n": "Simena (Kaleköy) Örenyeri",
      "p": "4 €",
      "y": "Müzekart",
-     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html"
+     "src": "https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html",
+     "s": "2027 tarifesinde 5 €"
     }
    ],
    "tips": [
@@ -4764,6 +4953,14 @@
     [
      "Müzekart ücretleri değişiyor — Alo Maliye",
      "https://www.alomaliye.com/2026/11/11/muzekart-ucretleri-degisiyor/"
+    ],
+    [
+     "2027 müze tarifesi (1 Nisan 2027) — KTB cetveli",
+     "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+    ],
+    [
+     "Türkiye Müzeleri (KTB) — resmi müze sayfası",
+     "https://www.turkishmuseums.com/museum/detail/1972-antalya-simena-archeological-site/1972/4"
     ]
    ]
   }
